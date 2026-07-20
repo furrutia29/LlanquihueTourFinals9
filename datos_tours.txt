@@ -1,0 +1,3 @@
+TR01,Volcan Osorno,45000
+TR02,Saltos del Petrohue,35000
+TR03,Lago Todos los Santos,25000
